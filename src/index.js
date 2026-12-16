@@ -8,6 +8,7 @@
 export { default as duplication } from './icons/duplication';
 export { default as pencil } from './icons/pencil';
 export { default as plus } from './icons/plus';
+export { default as polylangPictogram } from './icons/polylang-pictogram';
 export { default as synchronization } from './icons/synchronization';
 export { default as translation } from './icons/translation';
 export { default as trash } from './icons/trash';
