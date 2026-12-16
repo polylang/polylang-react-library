@@ -14,7 +14,7 @@ const polylangPictogram = isPrimitivesComponents ? (
 		width="20"
 		height="20"
 		xmlns="http://www.w3.org/2000/svg"
-		viewBox="-7 0 60 60"
+		viewBox="-5 0 60 60"
 		fill="currentColor"
 	>
 		<Path
